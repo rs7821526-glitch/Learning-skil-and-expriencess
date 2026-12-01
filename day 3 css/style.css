@@ -1,0 +1,43 @@
+body{
+    h1{
+        background-color: rgb(255, 240, 240);
+    }
+}
+ h1{
+            color: blue;
+            color:rgb((50, 50, 50) );
+            color: #046364c7;
+            background-color: REd;
+
+
+
+
+            font-size: 100px;
+            font-weight:bold;
+        }
+        .bold{
+            font-weight:bold;
+        }
+        .t{
+            font-style:italic ;
+        }
+        .bold{
+            font-style: oblique;
+        }
+    .about{
+
+        font-size:6px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-weight: 6;
+    }
+
+    *{
+        margin: 0;
+        padding:0 ;
+    }
+    .boxmodel{
+        margin-right: 0%;
+        padding: 20px;
+        border:10px groove yellowgreen ;
+
+    }
